@@ -1,0 +1,88 @@
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+
+# Gradle files
+.gradle/
+build/
+/buildSrc/build/
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Android Studio
+*.iml
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/gradle.xml
+.idea/assetWizardSettings.xml
+.idea/dictionaries
+.idea/libraries
+.idea/caches
+.idea/modules.xml
+.idea/navEditor.xml
+.idea/deploymentTargetDropDown.xml
+.idea/deploymentTargetSelector.xml
+.idea/migrations.xml
+.idea/androidDeviceStreaming.xml
+.idea/rendering
+.idea/httpRequests
+.idea/dynamic.xml
+.idea/appInsightsSettings.xml
+
+# Keystore files (signing keys - NEVER commit these)
+*.jks
+*.keystore
+
+# External native build
+.externalNativeBuild/
+.cxx/
+
+# Google Services (may contain API keys)
+google-services.json
+
+# ProGuard output
+/app/proguard/
+
+# Log files
+*.log
+
+# OS-specific
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Captures (Android Studio memory/CPU profiler)
+captures/
+
+# Freeline
+freeline.py
+freeline/
+freeline_project_description.json
+
+# fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+fastlane/readme.md
+
+# Signing config files
+signing.properties
+
+# Misc
+*.swp
+*~
